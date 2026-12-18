@@ -7,7 +7,7 @@
 </div>
 
 <div>
-  <p>👋 Hello, I'm an aspiring Network Automation Engineer who's somewhat interested in Game Dev as well 🎮</p>
+  <p>👋 Hello, I'm an aspiring Engineer who loves EDM 🎵 </p>
   <p>🎓 I'm currently a penultimate-year student studying 
     <a href="https://ceg.nus.edu.sg/">Computer Engineering</a> at the 
     <a href="https://nus.edu.sg/">National University of Singapore</a>.
